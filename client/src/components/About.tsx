@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { Star, Award, Users } from "lucide-react";
-import chefImage from "@assets/generated_images/friendly_executive_chef_portrait.png";
+import chefImage from "@assets/Screenshot_20251226-150815_(1)_1766776137467.jpg";
 
 export default function About() {
   return (
@@ -25,13 +25,20 @@ export default function About() {
               Más que un restaurante, una filosofía de vida
             </h2>
             
-            <p className="text-muted-foreground text-lg mb-6 leading-relaxed">
-              Fundado en el corazón de Cataño, El Punto Vegano nació con la misión de demostrar que la cocina basada en plantas puede ser vibrante, sofisticada y profundamente satisfactoria.
-            </p>
-            
-            <p className="text-muted-foreground text-lg mb-8 leading-relaxed">
-              Creemos en el poder de los ingredientes locales. Trabajamos directamente con agricultores de Puerto Rico para traer a tu mesa lo mejor de nuestra tierra, respetando los ciclos naturales y minimizando nuestra huella ecológica. Cada plato cuenta una historia de tradición reinventada.
-            </p>
+            <div className="space-y-4 text-muted-foreground text-lg mb-8 leading-relaxed">
+              <p>
+                Todo comenzó con una pregunta sencilla: ¿Y si comer bien también pudiera sanar el alma y al planeta? En una pequeña cocina de puerto rico, entre aromas de albahaca fresca y risas compartidas, nació Punto Vegano. No como un negocio, sino como un acto de amor: por la tierra, por los animales, y por quienes buscan un estilo de vida más consciente.
+              </p>
+              <p>
+                Cada plato que servimos cuenta una historia: de agricultores locales, de ingredientes vivos, de recetas reinventadas con respeto y creatividad. Aquí no solo vienes a comer, vienes a reconectar.
+              </p>
+              <p>
+                Porque en Punto Vegano, creemos que lo natural no tiene por qué ser aburrido, y que lo saludable puede ser profundamente sabroso.
+              </p>
+              <p className="font-serif italic text-primary pt-2">
+                Bienvenid@ a tu nuevo punto de encuentro con lo esencial.
+              </p>
+            </div>
 
             {/* Stats */}
             <div className="grid grid-cols-3 gap-6 pt-4 border-t border-muted">
@@ -70,12 +77,12 @@ export default function About() {
             <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-2xl">
               <img 
                 src={chefImage} 
-                alt="Chef Ejecutivo" 
+                alt="Chef Rosa del Carmen" 
                 className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-8">
-                <h3 className="text-white text-2xl font-serif font-bold">Chef Mateo Rivera</h3>
-                <p className="text-white/80">Fundador & Chef Ejecutivo</p>
+                <h3 className="text-white text-2xl font-serif font-bold">Chef Rosa del Carmen</h3>
+                <p className="text-white/80">Fundadora & Chef Ejecutiva</p>
               </div>
             </div>
             {/* Decorative Element */}
