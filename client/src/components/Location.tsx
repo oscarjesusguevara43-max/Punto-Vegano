@@ -70,7 +70,7 @@ export default function Location() {
           {/* Map Side */}
           <div className="h-[400px] lg:h-auto bg-gray-200 relative min-h-[400px]">
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.877073264421!2d-66.11545692398517!3d18.4439066715206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c036bd7a4362143%3A0xc3c5097072f22b7a!2sCata%C3%B1o%2C%20Puerto%20Rico!5e0!3m2!1sen!2sus!4v1709928374823!5m2!1sen!2sus" 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3784.872200427329!2d-66.11586940000001!3d18.4441295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8c036bd79f76a5c3%3A0xe2f7b47b4d3d2e6b!2s6%20Calle%20Wilson%2C%20Cata%C3%B1o%2C%2000962!5e0!3m2!1ses!2spr!4v1709928374823!5m2!1ses!2spr" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
