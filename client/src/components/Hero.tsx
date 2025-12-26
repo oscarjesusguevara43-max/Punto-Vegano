@@ -1,7 +1,7 @@
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { ChevronDown } from "lucide-react";
-import heroImage from "@assets/generated_images/signature_vegan_dish_high_quality.png";
+import heroImage from "@assets/Screenshot_20251226-151436_(1)_1766776548489.jpg";
 
 export default function Hero() {
   const scrollToReservations = () => {
@@ -18,10 +18,10 @@ export default function Hero() {
       <div className="absolute inset-0 z-0">
         <img
           src={heroImage}
-          alt="Signature Vegan Dish"
-          className="w-full h-full object-cover"
+          alt="Signature Vegan Pizza"
+          className="w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/50" />
       </div>
 
       {/* Content */}
@@ -30,7 +30,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, ease: "easeOut" }}
-          className="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight"
+          className="text-5xl md:text-7xl font-serif font-bold mb-6 leading-tight drop-shadow-lg"
         >
           Sabores que nacen de la tierra
         </motion.h1>
@@ -39,7 +39,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
-          className="text-lg md:text-2xl font-light mb-10 max-w-3xl mx-auto text-gray-100"
+          className="text-lg md:text-2xl font-light mb-10 max-w-3xl mx-auto text-gray-100 drop-shadow-md"
         >
           Cocina vegana con alma local, ingredientes vivos y un compromiso con tu bienestar
         </motion.p>
