@@ -1,16 +1,33 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
-import { Maximize2, X } from "lucide-react";
-import restaurantInterior from "@assets/generated_images/cozy_vegan_restaurant_interior.png";
+import { Dialog, DialogContent } from "@/components/ui/dialog";
+import { Maximize2 } from "lucide-react";
+
+// Attached Gallery Images
+import interior1 from "@assets/Screenshot_20251226-151401_(1)_1766777089786.jpg";
+import interior2 from "@assets/Screenshot_20251226-151406_(1)_1766777090020.jpg";
+import food1 from "@assets/Screenshot_20251226-151411_(1)_1766777090097.jpg";
+import food2 from "@assets/Screenshot_20251226-151414_(1)_1766777090182.jpg";
+import food3 from "@assets/Screenshot_20251226-151425_(1)_1766777090304.jpg";
+import food4 from "@assets/Screenshot_20251226-151452_(1)_1766777090492.jpg";
+import food5 from "@assets/Screenshot_20251226-151423_(1)_1766777090536.jpg";
+import food6 from "@assets/Screenshot_20251226-151421_(1)_1766777090580.jpg";
+import food7 from "@assets/Screenshot_20251226-151429_(1)_1766777090335.jpg";
+import food8 from "@assets/Screenshot_20251226-151428_(1)_1766777090370.jpg";
+import food9 from "@assets/Screenshot_20251226-151434_(1)_1766777090450.jpg";
 
 const images = [
-  { id: 1, src: restaurantInterior, alt: "Interior del Restaurante", span: "md:col-span-2 md:row-span-2" },
-  { id: 2, src: "https://images.unsplash.com/photo-1540914124281-342587941389?w=800&auto=format&fit=crop&q=60", alt: "Bowl Colorido", span: "md:col-span-1 md:row-span-1" },
-  { id: 3, src: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&auto=format&fit=crop&q=60", alt: "Pizza Vegana", span: "md:col-span-1 md:row-span-1" },
-  { id: 4, src: "https://images.unsplash.com/photo-1511690656952-34342d5c71df?w=800&auto=format&fit=crop&q=60", alt: "Chef Preparando", span: "md:col-span-1 md:row-span-2" },
-  { id: 5, src: "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?w=800&auto=format&fit=crop&q=60", alt: "Entrada Gourmet", span: "md:col-span-1 md:row-span-1" },
-  { id: 6, src: "https://images.unsplash.com/photo-1595854341472-ffef349af298?w=800&auto=format&fit=crop&q=60", alt: "Cocktail", span: "md:col-span-1 md:row-span-1" },
+  { id: 1, src: interior1, alt: "Interior El Punto Vegano 1", span: "md:col-span-2 md:row-span-2" },
+  { id: 2, src: food1, alt: "Plato Especial 1", span: "md:col-span-1 md:row-span-1" },
+  { id: 3, src: food2, alt: "Burger Especial", span: "md:col-span-1 md:row-span-1" },
+  { id: 4, src: interior2, alt: "Interior El Punto Vegano 2", span: "md:col-span-1 md:row-span-2" },
+  { id: 5, src: food3, alt: "Bowl Nutritivo", span: "md:col-span-1 md:row-span-1" },
+  { id: 6, src: food4, alt: "Pizza Vegana Pro", span: "md:col-span-1 md:row-span-1" },
+  { id: 7, src: food5, alt: "Presentación Gourmet", span: "md:col-span-1 md:row-span-1" },
+  { id: 8, src: food6, alt: "Nuestra Cocina", span: "md:col-span-1 md:row-span-1" },
+  { id: 9, src: food7, alt: "Detalle Plato", span: "md:col-span-1 md:row-span-1" },
+  { id: 10, src: food8, alt: "Arroz y Granos", span: "md:col-span-1 md:row-span-1" },
+  { id: 11, src: food9, alt: "Pizza para llevar", span: "md:col-span-1 md:row-span-1" },
 ];
 
 export default function Gallery() {
@@ -31,7 +48,7 @@ export default function Gallery() {
               className={`relative group overflow-hidden rounded-lg cursor-pointer ${image.span}`}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
-              transition={{ delay: index * 0.1 }}
+              transition={{ delay: index * 0.05 }}
               viewport={{ once: true }}
               onClick={() => setSelectedId(image.id)}
             >
@@ -47,7 +64,6 @@ export default function Gallery() {
           ))}
         </div>
 
-        {/* Lightbox */}
         <Dialog open={!!selectedId} onOpenChange={() => setSelectedId(null)}>
           <DialogContent className="max-w-4xl p-0 overflow-hidden bg-transparent border-none shadow-none">
              {selectedId && (
